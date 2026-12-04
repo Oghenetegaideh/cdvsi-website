@@ -250,3 +250,6 @@ tbody tr:last-child td{border-bottom:0}
 /* Logo in header */
 .brand img{width:auto;height:60px}
 @media (max-width:820px){.brand img{width:auto;height:46px}}
+
+/* Footer address */
+.foot .addr{font-style:normal;margin-bottom:.9rem;line-height:1.55}
